@@ -1,0 +1,688 @@
+/*==================================================
+            IMPORTAR FUENTE DE GOOGLE
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==================================================
+                CONFIGURACIÓN GENERAL
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f5f7fb;
+    color:#333;
+    overflow-x:hidden;
+
+}
+
+/*==================================================
+                    COLORES
+==================================================*/
+
+:root{
+
+    --azul:#2563eb;
+    --azulOscuro:#1e40af;
+    --celeste:#60a5fa;
+    --violeta:#7c3aed;
+    --gris:#6b7280;
+    --blanco:#ffffff;
+    --fondo:#f5f7fb;
+
+}
+
+/*==================================================
+                    NAVBAR
+==================================================*/
+
+.navbar{
+
+    transition:.4s;
+    padding:15px;
+
+}
+
+.navbar-brand{
+
+    font-size:1.5rem;
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white !important;
+    margin-left:15px;
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffe082 !important;
+
+}
+
+/*==================================================
+                    BOTONES
+==================================================*/
+
+.btn{
+
+    border-radius:30px;
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:var(--azul);
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--violeta);
+    transform:translateY(-3px);
+
+}
+
+.btn-outline-primary:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/*==================================================
+                    TITULOS
+==================================================*/
+
+section h2{
+
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+section{
+
+    padding-top:90px;
+
+}
+/*======================
+        HERO
+=======================*/
+
+#inicio{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed);
+
+    color:white;
+
+}
+
+#inicio h1{
+
+    font-size:4rem;
+
+    font-weight:700;
+
+}
+
+#inicio p{
+
+    line-height:1.8;
+
+}
+
+.foto-perfil{
+
+    width:360px;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:10px solid rgba(255,255,255,.35);
+
+    box-shadow:
+
+        0 0 40px rgba(255,255,255,.35),
+
+        0 25px 45px rgba(0,0,0,.25);
+
+    transition:.5s;
+
+}
+
+.foto-perfil:hover{
+
+    transform:scale(1.06) rotate(-3deg);
+
+}
+
+#inicio .btn{
+
+    border-radius:40px;
+
+    padding:12px 30px;
+
+}
+/*==================================================
+                SOBRE MI
+==================================================*/
+
+#sobreMi{
+
+    background:white;
+
+}
+
+#sobreMi img{
+
+    border-radius:50%;
+    border:6px solid var(--azul);
+    transition:.4s;
+
+}
+
+#sobreMi img:hover{
+
+    transform:rotate(5deg) scale(1.05);
+
+}
+
+#sobreMi .card{
+
+    border:none;
+
+}
+
+#sobreMi p{
+
+    line-height:1.9;
+
+}
+/*==================================================
+                HABILIDADES
+==================================================*/
+
+.habilidad-card{
+
+    border:none;
+    border-radius:18px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.habilidad-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+        0 20px 35px rgba(0,0,0,.12);
+
+}
+
+.habilidad-card i{
+
+    transition:.5s;
+
+}
+
+.habilidad-card:hover i{
+
+    transform:scale(1.2);
+
+}
+
+.habilidad-card h4{
+
+    font-weight:600;
+
+}
+
+.habilidad-card p{
+
+    font-size:.95rem;
+
+}
+/*==================================================
+                PROYECTOS
+==================================================*/
+
+#proyectos{
+
+    background:#eef3ff;
+
+}
+
+.proyecto-card{
+
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+
+}
+
+.proyecto-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.proyecto-card img{
+
+    height:220px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.proyecto-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.proyecto-card .card-body{
+
+    padding:25px;
+
+}
+
+.proyecto-card h4{
+
+    color:var(--azulOscuro);
+    font-weight:600;
+
+}
+
+.proyecto-card p{
+
+    color:var(--gris);
+
+}
+
+.card-footer{
+
+    padding:20px;
+}
+/*==================================================
+                CONTACTO
+==================================================*/
+
+#contacto{
+
+    background:white;
+
+}
+
+#contacto .card{
+
+    border:none;
+    border-radius:20px;
+
+}
+
+.form-control{
+
+    border-radius:12px;
+    padding:15px;
+    border:2px solid #dbe4ff;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    border-color:var(--azul);
+
+    box-shadow:0 0 15px rgba(37,99,235,.25);
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+label{
+
+    font-weight:600;
+
+}
+/*==================================================
+                    FOOTER
+==================================================*/
+
+footer{
+
+   /* background:linear-gradient(
+    90deg,
+    var(--azul),
+    var(--violeta));*/
+     background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed);
+
+}
+
+footer h5{
+
+    font-size:1.6rem;
+
+}
+
+footer i{
+
+    transition:.3s;
+
+}
+
+footer i:hover{
+
+    color:#ffe082;
+
+    transform:translateY(-5px);
+
+}
+/*==================================================
+            BOTÓN VOLVER ARRIBA
+==================================================*/
+
+#btnArriba{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:55px;
+
+    height:55px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    display:none;
+
+    z-index:999;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+}
+
+
+
+/*
+RESPONSIVIDAD
+*/ 
+
+
+@media(max-width:992px){
+
+#inicio{
+
+text-align:center;
+
+}
+
+#inicio img{
+
+margin-top:50px;
+
+width:260px;
+height:260px;
+
+}
+
+#inicio h1{
+
+font-size:2.8rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+padding:10px;
+
+}
+
+section{
+
+padding:80px 15px;
+
+}
+
+h2{
+
+font-size:2rem;
+
+}
+
+#inicio h1{
+
+font-size:2.3rem;
+
+}
+
+#inicio h3{
+
+font-size:1.3rem;
+
+}
+
+#inicio img{
+
+width:220px;
+height:220px;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+#inicio h1{
+
+font-size:2rem;
+
+}
+
+#inicio p{
+
+font-size:.95rem;
+
+}
+
+.btn{
+
+width:100%;
+margin-top:10px;
+
+}
+
+.card-footer{
+
+flex-direction:column;
+gap:10px;
+
+}
+
+.card-footer a{
+
+width:100%;
+
+}
+
+}
+/*
+ MODO OSCURO
+*/
+.dark-mode{
+
+    background:#121212;
+    color:white;
+
+}
+
+/* Secciones */
+
+.dark-mode section{
+
+    background:#121212 !important;
+    color:white;
+
+}
+
+/* Cards */
+
+.dark-mode .card{
+
+    background:#1f1f1f;
+    color:white;
+
+}
+
+/* Footer */
+
+.dark-mode footer{
+
+    background:#000;
+
+}
+
+/* Formularios */
+
+.dark-mode .form-control{
+
+    background:#2a2a2a;
+
+    color:white;
+
+    border:1px solid #555;
+
+}
+
+.dark-mode .form-control::placeholder{
+
+    color:#ccc;
+
+}
+
+/* Navbar */
+
+.dark-mode .navbar{
+
+    background:#111 !important;
+
+}
+
+/* Texto */
+
+.dark-mode .text-muted{
+
+    color:#d4d4d4 !important;
+
+}
+
+/* Botones */
+
+.dark-mode .btn-outline-primary{
+
+    color:white;
+
+    border-color:white;
+
+}
+
+.dark-mode .btn-outline-primary:hover{
+
+    background:white;
+
+    color:black;
+
+}
+.dark-mode #sobreMi{
+
+    background:#181818;
+
+}
+
+.dark-mode #habilidades{
+
+    background:#202020;
+
+}
+
+.dark-mode #proyectos{
+
+    background:#181818;
+
+}
+
+.dark-mode #contacto{
+
+    background:#202020;
+
+}
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode p{
+
+    color:white;
+
+}
